@@ -1,3 +1,12 @@
+/** Project: Lab 4 - Pizza Web Service
+ * Purpose Details: Represents a pizza order object to be serialized into JSON.
+ * Course: IST 311 / Web Services Lab
+ * Author: Marco Campoverde
+ * Date Developed: 6/12/2026
+ * Last Date Changed: 6/14/2026
+ * Rev: 6/14/2026
+ */
+
 package com.campoverde.lab4;
 
 import com.google.gson.Gson;
